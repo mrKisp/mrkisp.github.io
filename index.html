@@ -12,6 +12,7 @@
   <meta property="og:description" content="Selected game projects, design work, and gameplay engineering by Christopher Hunter.">
   <meta property="og:type" content="website">
   <title>Christopher Hunter | Technical Designer &amp; Gameplay Engineer</title>
+  <link rel="icon" type="image/png" sizes="64x64" href="assets/favicon.png">
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="custom.css">
@@ -24,13 +25,19 @@
   <header class="site-header">
     <div class="shell header-inner">
       <a class="wordmark" href="#top" aria-label="Christopher Hunter, back to top">
-        <span class="wordmark-mark" aria-hidden="true">CH<span class="mark-dot">.</span></span>
+        <span class="wordmark-avatar" aria-hidden="true">
+          <picture>
+            <source media="(prefers-reduced-motion: reduce)" srcset="assets/sprites/rogue-avatar.png">
+            <img src="assets/sprites/rogue-avatar.gif" width="16" height="19" alt="">
+          </picture>
+        </span>
         <span class="wordmark-name">Christopher Hunter</span>
       </a>
       <nav class="site-nav" aria-label="Primary">
         <a href="#work">Work</a>
         <a href="#about">About</a>
         <a href="#skills">Skills</a>
+        <a href="#currently-playing">Playing</a>
         <a href="#contact">Contact</a>
         <a class="nav-resume" href="assets/Christopher_Hunter_Resume.pdf" target="_blank" rel="noopener">Resume <span aria-hidden="true">&#8599;</span></a>
       </nav>
@@ -53,20 +60,34 @@
           <span>B.S. Computer Science, May 2027</span>
         </div>
       </div>
-      <div class="hero-art" aria-hidden="true">
-        <div class="orbit orbit-one"></div>
-        <div class="orbit orbit-two"></div>
-        <div class="orbit orbit-three"></div>
-        <div class="hero-core">
-          <span class="hero-core-small">DESIGN</span>
-          <span class="hero-core-plus">+</span>
-          <span class="hero-core-large">CODE</span>
+      <div class="hero-work">
+        <div class="gameplay-window">
+          <div class="window-titlebar"><span class="window-indicator" aria-hidden="true"></span> Currently building / Sloppy Dungeon</div>
+          <div class="hero-video">
+            <a class="youtube-preview" href="https://youtu.be/G7Oo46WxifE" data-youtube-id="G7Oo46WxifE" data-video-title="Sloppy Dungeon closed-beta gameplay" aria-label="Play Sloppy Dungeon closed-beta gameplay">
+              <img src="assets/media/sloppy/gameplay-poster.webp" width="1280" height="720" alt="Sloppy Dungeon gameplay: fighting enemies in a torchlit pixel-art dungeon" fetchpriority="high">
+              <span class="play-pill"><span class="play-triangle" aria-hidden="true"></span> Play gameplay</span>
+            </a>
+          </div>
+          <p class="gameplay-caption">Encounters, gameplay code &amp; pixel art.<br><a href="#sloppy-dungeon">Meet the project</a> <span aria-hidden="true">/</span> <a href="https://youtu.be/G7Oo46WxifE" target="_blank" rel="noopener noreferrer">Watch on YouTube &#8599;</a></p>
         </div>
-        <span class="art-node node-one"></span>
-        <span class="art-node node-two"></span>
-        <span class="art-node node-three"></span>
-        <span class="art-label art-label-top">01 / systems</span>
-        <span class="art-label art-label-bottom">02 / worlds</span>
+        <div class="sprite-credit">
+          <span class="sprite-credit-art" aria-hidden="true">
+            <picture>
+              <source media="(prefers-reduced-motion: reduce)" srcset="assets/sprites/slpr.png">
+              <img src="assets/sprites/slpr.gif" width="39" height="19" alt="">
+            </picture>
+            <picture>
+              <source media="(prefers-reduced-motion: reduce)" srcset="assets/sprites/pocket-radar.png">
+              <img src="assets/sprites/pocket-radar.gif" width="22" height="26" alt="">
+            </picture>
+            <picture>
+              <source media="(prefers-reduced-motion: reduce)" srcset="assets/sprites/rogue-avatar.png">
+              <img src="assets/sprites/rogue-avatar.gif" width="16" height="19" alt="">
+            </picture>
+          </span>
+          <p>The pixels in the wallpaper?<br>I made those for Sloppy Dungeon.</p>
+        </div>
       </div>
     </section>
 
@@ -83,7 +104,7 @@
         <div class="work-group" id="in-progress">
           <div class="group-heading">
             <h3>In progress</h3>
-            <span class="group-count">01 project</span>
+            <span class="group-count">02 projects</span>
           </div>
 
           <article class="project" id="sloppy-dungeon" aria-labelledby="sloppy-heading">
@@ -91,8 +112,11 @@
               <div class="gallery" data-gallery="sloppy" aria-label="Sloppy Dungeon media gallery">
                 <div class="gallery-stage" data-stage aria-live="polite">
                   <figure class="media-figure">
-                    <img src="assets/cover-sloppy.svg" alt="Illustrated portfolio cover for Sloppy Dungeon">
-                    <figcaption>Illustrated cover. Gameplay clip available in the gallery.</figcaption>
+                    <a class="youtube-preview" href="https://youtu.be/G7Oo46WxifE" aria-label="Watch Sloppy Dungeon closed-beta gameplay on YouTube">
+                      <img src="assets/media/sloppy/gameplay-poster.webp" width="1280" height="720" alt="Combat gameplay from the Sloppy Dungeon closed beta" loading="lazy">
+                      <span class="play-pill"><span class="play-triangle" aria-hidden="true"></span> Play gameplay</span>
+                    </a>
+                    <figcaption>Closed-beta gameplay / weapons, enemies &amp; dungeon encounters</figcaption>
                   </figure>
                 </div>
                 <div class="gallery-controls">
@@ -123,7 +147,45 @@
                 <a href="https://youtu.be/G7Oo46WxifE" target="_blank" rel="noopener noreferrer">Watch beta gameplay <span aria-hidden="true">&#8599;</span></a>
                 <a href="https://github.com/mrKisp" target="_blank" rel="noopener noreferrer">GitHub profile <span aria-hidden="true">&#8599;</span></a>
               </div>
-              <p class="project-note">Public release is planned. Run validation and leaderboard rewards are in development. Adding some other fun tidbits...</p>
+              <p class="project-note">Public release is planned. Run validation and leaderboard rewards are in development.</p>
+            </div>
+          </article>
+
+          <article class="project project-prototype" id="project-identity-forge" aria-labelledby="identity-heading">
+            <div class="project-media">
+              <div class="gallery gallery-prototype" data-gallery="identity" aria-label="Project Identity Forge prototype gallery">
+                <div class="gallery-stage" data-stage aria-live="polite">
+                  <figure class="media-figure">
+                    <img src="assets/media/identity-forge/combat-prototype.webp" width="1422" height="703" alt="Project Identity Forge combat prototype with a visualized attack volume around the player and on-screen action buttons" loading="lazy">
+                    <figcaption>Combat prototype / attack-volume visualization &amp; action UI</figcaption>
+                  </figure>
+                </div>
+                <div class="gallery-controls">
+                  <span class="gallery-count" data-count aria-live="polite"></span>
+                  <div class="gallery-nav">
+                    <button type="button" data-prev aria-label="Previous Project Identity Forge screenshot"><span aria-hidden="true">&#8592;</span></button>
+                    <button type="button" data-next aria-label="Next Project Identity Forge screenshot"><span aria-hidden="true">&#8594;</span></button>
+                  </div>
+                </div>
+                <div class="gallery-thumbnails" data-thumbnails aria-label="Select Project Identity Forge screenshot"></div>
+              </div>
+              <p class="prototype-caption">From the workbench: early systems prototypes in Unreal Engine.</p>
+            </div>
+            <div class="project-copy">
+              <div class="project-topline"><span class="project-number">02 / Capstone &amp; thesis</span><span class="status status-prototype">Prototype</span></div>
+              <h4 id="identity-heading">Project Identity Forge</h4>
+              <p class="project-subtitle">A gacha/RPG vertical slice and my capstone/thesis project. My primary focus is engineering the systems that bring combat, conversations, and quests together.</p>
+              <div class="project-facts">
+                <span>Unreal Engine / Blueprints</span>
+                <span>Primary role: engineer</span>
+                <span>Anticipated Spring 2027</span>
+              </div>
+              <ul class="contributions">
+                <li>Design and implement more engaging combat, with early prototypes for attacks and their interactions.</li>
+                <li>Build dialogue and quest systems to support character interactions and player progression.</li>
+                <li>Create UI elements for gameplay actions and dialogue choices.</li>
+              </ul>
+              <p class="project-note">In development. Screenshots show prototype systems and placeholder visuals. Vertical slice anticipated in Spring 2027.</p>
             </div>
           </article>
         </div>
@@ -154,7 +216,7 @@
               </div>
             </div>
             <div class="project-copy">
-              <div class="project-topline"><span class="project-number">02 / Team project</span><span class="status status-complete">Released</span></div>
+              <div class="project-topline"><span class="project-number">03 / Team project</span><span class="status status-complete">Released</span></div>
               <h4 id="quick-heading">Quick, Hide the Booze!</h4>
               <p class="project-subtitle">A frantic dorm cleanup game where every second counts before the RA arrives, made for a trad game dev course.</p>
               <div class="project-facts">
@@ -194,7 +256,7 @@
               </div>
             </div>
             <div class="project-copy">
-              <div class="project-topline"><span class="project-number">03 / Team project</span><span class="status status-complete">Released</span></div>
+              <div class="project-topline"><span class="project-number">04 / Team project</span><span class="status status-complete">Released</span></div>
               <h4 id="solarian-heading">Solarian</h4>
               <p class="project-subtitle">An educational space adventure that makes planetary exploration part of the challenge.</p>
               <div class="project-facts">
@@ -225,7 +287,7 @@
         </div>
         <div class="about-copy">
           <p>I'm a senior at the University of Utah pursuing a B.S. in Computer Science with a Games Emphasis. I've been passionate about how games are made and what makes them fun my whole life. Discovering that 30 second loop that keeps players going is what I strive for and getting them to work in-game pushes me to understand them deeper.</p>
-          <p>I'm in the Honors College and expect to graduate with University Honors in May 2027. My current capstone work includes creating 3D combat, dialogue, quest, and movement systems in Unreal Engine.</p>
+          <p>I'm in the Honors College and expect to graduate with University Honors in May 2027. For my capstone/thesis, <a href="#project-identity-forge">Project Identity Forge</a>, I'm primarily engineering combat, dialogue, quest, and UI systems in Unreal Engine.</p>
           <div class="about-detail">
             <span class="detail-label">Interested in</span>
             <span>Technical design / gameplay engineering / gameplay systems / software engineering</span>
@@ -259,6 +321,63 @@
             <h3>Design &amp; art</h3>
             <p>Level blockouts, encounter and systems design, playtesting, Aseprite, Maya, Blender, Photoshop, Illustrator (working familiarity)</p>
           </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="playing-section section-pad" id="currently-playing" aria-labelledby="playing-heading">
+      <div class="shell">
+        <div class="section-heading playing-heading">
+          <div>
+            <p class="eyebrow">Off the clock / still taking notes</p>
+            <h2 id="playing-heading">Currently playing</h2>
+          </div>
+          <p>The games I'm spending time with, and the ideas I want to bring into my own work.</p>
+        </div>
+        <!-- Edit the title, poster, and Notes list in each card to update this shelf. -->
+        <div class="playing-grid">
+          <article class="playing-card" aria-labelledby="destiny-heading">
+            <h3 id="destiny-heading">Destiny 2</h3>
+            <a class="game-poster" href="https://store.steampowered.com/app/1085660/Destiny_2/" target="_blank" rel="noopener noreferrer" aria-label="Destiny 2 on Steam">
+              <img src="assets/media/playing/destiny.webp" width="600" height="900" alt="Destiny 2 official game poster" loading="lazy" decoding="async">
+            </a>
+            <div class="playing-notes">
+              <h4>Notes</h4>
+              <ul>
+                <li>Amazing buildcrafting potential with extensive player freedom.</li>
+                <li>Deep interaction between armor, weapon, subclass, and artifact choices.</li>
+                <li>Involved endgame that requires players to teach each other mechanics.</li>
+              </ul>
+            </div>
+          </article>
+          <article class="playing-card" aria-labelledby="marathon-heading">
+            <h3 id="marathon-heading">Marathon <span>(2026)</span></h3>
+            <a class="game-poster" href="https://store.steampowered.com/app/3065800/Marathon/" target="_blank" rel="noopener noreferrer" aria-label="Marathon on Steam">
+              <img src="assets/media/playing/marathon.webp" width="600" height="900" alt="Marathon official game poster" loading="lazy" decoding="async">
+            </a>
+            <div class="playing-notes">
+              <h4>Notes</h4>
+              <ul>
+                <li>Harsh combat punishes players for ignoring PvP skills (might be to its detriment).</li>
+                <li>Fluid gunplay.</li>
+                <li>Highly rewarding squad-centric gameplay.</li>
+              </ul>
+            </div>
+          </article>
+          <article class="playing-card" aria-labelledby="balatro-heading">
+            <h3 id="balatro-heading">Balatro</h3>
+            <a class="game-poster" href="https://store.steampowered.com/app/2379780/Balatro/" target="_blank" rel="noopener noreferrer" aria-label="Balatro on Steam">
+              <img src="assets/media/playing/balatro.webp" width="600" height="900" alt="Balatro official game poster" loading="lazy" decoding="async">
+            </a>
+            <div class="playing-notes">
+              <h4>Notes</h4>
+              <ul>
+                <li>DEEP buildcrafting and player expression through the joker system, with an insane amount of player freedom through tarot cards to mix up builds.</li>
+                <li>New decks provide new playstyles.</li>
+                <li>Players can play for a couple minutes or hours for a single run (!!)</li>
+              </ul>
+            </div>
+          </article>
         </div>
       </div>
     </section>

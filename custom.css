@@ -1,14 +1,14 @@
 /*
-  CUSTOMIZE YOUR 90s WALLPAPER HERE
+  CUSTOMIZE YOUR SPRITE WALLPAPER HERE
   1. Put your own image or GIF in the assets folder.
   2. Change --wallpaper-image to url("assets/your-file.gif").
   3. Adjust --wallpaper-size, colors, and panel colors as you like.
   Changes here override styles.css without touching the layout rules.
 */
 :root {
-  --wallpaper-image: url("assets/background-tile.svg");
+  --wallpaper-image: url("assets/background-sprites.gif");
   --wallpaper-color: #25245a;
-  --wallpaper-size: 180px 180px;
+  --wallpaper-size: 360px 840px;
   --panel: #fff8df;
   --panel-light: #fffdf3;
   --ink: #242243;
@@ -20,4 +20,8 @@
   --yellow: #ffe16b;
   --purple: #6553aa;
   --blue: #4b67cc;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root { --wallpaper-image: url("assets/background-sprites.svg"); }
 }

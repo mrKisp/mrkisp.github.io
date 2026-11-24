@@ -1,1 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" fill="#25245a"/><rect x="4" y="4" width="56" height="56" fill="none" stroke="#ff4ea3" stroke-width="5"/><text x="32" y="42" text-anchor="middle" font-family="monospace" font-size="26" font-weight="900" fill="#ffe16b">CH</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" shape-rendering="crispEdges">
+  <rect width="64" height="64" fill="#25245a"/>
+  <rect x="1" y="1" width="62" height="62" fill="none" stroke="#ff4ea3" stroke-width="2"/>
+  <image x="8" y="3" width="48" height="57" style="image-rendering:pixelated" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAATCAYAAACZZ43PAAABmklEQVR42qWUv0sCYRjHP691CEENhUM6GNoPGosWQRyEc7IWS/oDOlqzqT8gaFRoCofmjqSlpoMGk4oEl2hwMGiowajBBgODt6G74+48Q+qBB97nvef7fb5834eDf4YYcC+HxfgRyHRIJ24WLc/Hy9e8Cyf8wN5wksWBsoNk1E9jY+yNr+4DAJ8fNe7Gk0y81+hMJkGmXL0Bv2lf3QeyG4dkOnXWZJCDzU/aCmQ6de5E9XeCFpDdOKR6tESle0tZ0QAoaiuUFY2ER8HoIKvbCuyuZyEDMaYB2M+cYVQufn1GmQ7ptJQd5nulPlLjxzwXzqUgGg4T78FIr8QM4BRbHTDU6YG0plrgYzOLC0VSwHIy0bdkwrl5ZgNvj09MxaJ2U6FZ4CStc391zVQsSqN2Y2MDgNTM5VmcnWNxds4GbTcL7DW3CPLB6mXe7vEqsLfPXFOWkwnCkQgAL8/PAHZ9fnLq64X0phbSpRbS7Vo1zzlVlX4mipyqYqUV5de8q7Yip6o2kbAu/vo/CABUDEP8BVwxDCH85A0DtM7f+uGOFukgt0oAAAAASUVORK5CYII="/>
+</svg>

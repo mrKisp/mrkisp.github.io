@@ -5,6 +5,35 @@
   var year = document.getElementById("year");
   if (year) year.textContent = String(new Date().getFullYear());
 
+  // Leave room for the sticky navigation when its links wrap on smaller screens.
+  var header = document.querySelector(".site-header");
+  if (header && window.ResizeObserver) {
+    new ResizeObserver(function () {
+      document.documentElement.style.setProperty("--header-clearance", Math.ceil(header.getBoundingClientRect().height + 16) + "px");
+    }).observe(header);
+  }
+
+  function connectYouTubePreview(preview, id, title) {
+    preview.addEventListener("click", function (event) {
+      // Keep the normal link available for opening the hero clip in another tab.
+      if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      var frame = document.createElement("iframe");
+      frame.src = "https://www.youtube-nocookie.com/embed/" + encodeURIComponent(id) + "?autoplay=1&rel=0";
+      frame.title = title || "Gameplay clip";
+      frame.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
+      frame.referrerPolicy = "strict-origin-when-cross-origin";
+      frame.allowFullscreen = true;
+      frame.tabIndex = 0;
+      preview.replaceWith(frame);
+      frame.focus();
+    });
+  }
+
+  document.querySelectorAll("[data-youtube-id]").forEach(function (preview) {
+    connectYouTubePreview(preview, preview.dataset.youtubeId, preview.dataset.videoTitle);
+  });
+
   function makeImage(src, alt) {
     var image = document.createElement("img");
     image.src = src;
@@ -43,16 +72,7 @@
       playPill.appendChild(document.createTextNode("Play clip"));
       preview.appendChild(playPill);
 
-      preview.addEventListener("click", function () {
-        var frame = document.createElement("iframe");
-        frame.src = "https://www.youtube-nocookie.com/embed/" + encodeURIComponent(item.id) + "?autoplay=1";
-        frame.title = item.caption || "Gameplay clip";
-        frame.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
-        frame.referrerPolicy = "strict-origin-when-cross-origin";
-        frame.allowFullscreen = true;
-        preview.replaceWith(frame);
-        frame.focus();
-      });
+      connectYouTubePreview(preview, item.id, item.caption);
       figure.appendChild(preview);
     } else {
       figure.appendChild(makeImage(item.src, item.alt));
